@@ -373,3 +373,68 @@ footer {
     width: 100%;
   }
 }
+
+
+/* Dokumentasi Teknologi */
+.technology-section {
+  margin-top: 55px;
+}
+
+.technology-section h2 {
+  color: #405578;
+  font-size: 23px;
+  margin-bottom: 10px;
+}
+
+.technology-section p {
+  color: #8995a9;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.technology-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-top: 22px;
+}
+
+.technology-card {
+  padding: 22px;
+  background: #ffffff;
+  border: 1px solid #edf0f7;
+  border-radius: 15px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.technology-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(83, 111, 189, 0.08);
+}
+
+.technology-card h3 {
+  color: #5879c5;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.technology-card p {
+  color: #8995a9;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+@media (max-width: 600px) {
+  .technology-section {
+    margin-top: 40px;
+  }
+
+  .technology-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .technology-card {
+    padding: 18px;
+  }
+}

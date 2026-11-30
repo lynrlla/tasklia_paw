@@ -104,9 +104,103 @@ app.innerHTML = `
     </section>
   </main>
 
+
+  <section class="technology-section">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">PROJECT DOCUMENTATION</p>
+        <h2>Teknologi yang Digunakan</h2>
+        <p>Mengenal teknologi di balik pengembangan TaskLia.</p>
+      </div>
+    </div>
+
+    <div class="technology-grid">
+      <article class="technology-card">
+        <h3>1. Git dan GitHub</h3>
+        <p>
+          Git digunakan untuk mencatat perubahan kode dan mengelola versi
+          aplikasi. GitHub digunakan untuk menyimpan repository secara online.
+        </p>
+        <p>
+          Perintah yang digunakan meliputi git init, add, commit, push,
+          pull, branch, dan merge.
+        </p>
+      </article>
+
+      <article class="technology-card">
+        <h3>2. npm</h3>
+        <p>
+          npm (Node Package Manager) digunakan untuk mengelola package
+          dan dependensi proyek.
+        </p>
+        <p>
+          Dependencies dibutuhkan aplikasi, sedangkan devDependencies
+          digunakan selama pengembangan. npm juga menjalankan script
+          seperti dev, build, dan preview.
+        </p>
+      </article>
+
+      <article class="technology-card">
+        <h3>3. TypeScript</h3>
+        <p>
+          TypeScript merupakan pengembangan JavaScript dengan sistem tipe
+          data untuk membantu mengurangi kesalahan dalam penulisan kode.
+        </p>
+        <p>
+          TaskLia menggunakan string, number, boolean, array, interface,
+          type alias, union type, dan generics.
+        </p>
+      </article>
+
+      <article class="technology-card">
+        <h3>4. Vite</h3>
+        <p>
+          Vite merupakan build tool yang menyediakan server pengembangan
+          dan membantu proses pembuatan aplikasi untuk produksi.
+        </p>
+      </article>
+
+      <article class="technology-card">
+        <h3>5. Environment Variables</h3>
+        <p>
+          Environment variables digunakan untuk menyimpan konfigurasi
+          aplikasi di luar kode utama.
+        </p>
+        <p>
+          TaskLia menggunakan file .env dan .env.example untuk konfigurasi
+          nama serta versi aplikasi. File .env tidak diunggah ke GitHub.
+        </p>
+        <p>
+          Variabel dengan awalan VITE_ dapat diakses browser sehingga
+          tidak boleh berisi informasi rahasia.
+        </p>
+      </article>
+
+      <article class="technology-card">
+        <h3>6. Compiler, Transpiler, dan Bundler</h3>
+        <p>
+          <strong>Compiler:</strong> memproses kode sumber dan dapat
+          melakukan pemeriksaan tipe.
+        </p>
+        <p>
+          <strong>Transpiler:</strong> mengubah TypeScript menjadi JavaScript.
+        </p>
+        <p>
+          <strong>Bundler:</strong> menggabungkan dan mengoptimalkan file
+          aplikasi untuk produksi.
+        </p>
+        <p>
+          Pada TaskLia, TypeScript diperiksa menggunakan tsc dan Vite
+          menangani proses build aplikasi.
+        </p>
+      </article>
+    </div>
+  </section>
+
   <footer>
     <p>Made with care by Lia · ${APP_NAME} v${APP_VERSION}</p>
   </footer>
+
 `
 
 initializeTaskApp()
