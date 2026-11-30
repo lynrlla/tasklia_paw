@@ -1,6 +1,5 @@
-
 import { defineConfig } from 'vite'
 
 export default defineConfig({
-  base: '/tasklia_paw/',
+  base: '/',
 })
